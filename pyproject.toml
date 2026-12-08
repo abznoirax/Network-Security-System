@@ -5,3 +5,21 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
+
+[tool.uv.workspace]
+members = [
+    ".",
+]
+
+[tool.uv.sources]
+network-security-system = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "certifi>=2026.11.20",
+    "network-security-system",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pymongo>=4.20.2",
+    "python-dotenv>=1.2.4",
+]
